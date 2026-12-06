@@ -20,9 +20,10 @@ var cli struct {
 
 	Version kong.VersionFlag `name:"version" short:"V" help:"Print version and exit."`
 
-	Scan  scanCmd  `cmd:"" help:"Walk paths and catalog files into the database."`
-	Dupes dupesCmd `cmd:"" help:"List groups of duplicate files."`
-	Stats statsCmd `cmd:"" help:"Summarize the database."`
+	Scan   scanCmd   `cmd:"" help:"Walk paths and catalog files into the database."`
+	Import importCmd `cmd:"" help:"Import files from other diskcat databases."`
+	Dupes  dupesCmd  `cmd:"" help:"List groups of duplicate files."`
+	Stats  statsCmd  `cmd:"" help:"Summarize the database."`
 }
 
 func main() {
